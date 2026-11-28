@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0F1A2B">
+<title>Księgowość IT — wybierz wersję</title>
+<link rel="icon" href="assets/logo.png">
+<style>
+:root{--paper:#F4F6F8;--ink:#0F1A2B;--muted:#556275;--line:#DCE2EA;--accent:#2F4BFF;--band:#0F1A2B;--band-fg:#E8EDF5;--band-muted:#9AA7BB}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:inherit}
+.top{background:var(--band);color:var(--band-fg)}
+.top div,main,footer{max-width:1240px;margin:auto;padding-inline:32px}
+.top div{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px}
+.top img{display:block;height:58px;width:auto}
+.badge{font:500 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--band-muted)}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:32px;padding-block:48px 34px}
+h1{font-weight:700;font-size:clamp(32px,4.2vw,52px);line-height:1.08;letter-spacing:-.025em;margin:0;max-width:680px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.intro p{max-width:330px;font-size:15px;color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;padding-bottom:48px}
+.option{display:block;text-decoration:none;min-width:0}
+.picture{aspect-ratio:16/10;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:10px;transition:box-shadow .2s,transform .2s}
+.picture img{width:100%;height:100%;display:block;object-fit:cover;object-position:top;transition:transform .3s}
+.option:hover .picture{transform:translateY(-3px);box-shadow:0 14px 28px rgba(15,26,43,.12)}
+.option:hover img{transform:scale(1.02)}
+.label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 2px}
+.label strong{font-size:17px;font-weight:600}
+.label strong small{font:500 12px ui-monospace,Menlo,monospace;color:var(--accent);margin-left:8px;letter-spacing:.04em}
+.label span{font-size:13px;color:var(--muted);white-space:nowrap}
+.option:focus-visible{outline:3px solid var(--accent);outline-offset:7px;border-radius:10px}
+.note{border:1px dashed #AEB9C8;border-radius:10px;display:flex;flex-direction:column;justify-content:center;padding:28px}
+.note h2{font-size:23px;line-height:1.2;margin:0 0 14px}
+.note p{font-size:14px;line-height:1.8;color:var(--muted);margin:0}
+.note b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-block:22px 28px;display:flex;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted)}
+@media(max-width:900px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{align-items:start;flex-direction:column;gap:18px}.intro p{max-width:540px}}
+@media(max-width:560px){.top div,main,footer{padding-inline:16px}.top img{height:52px}.badge{font-size:10px;letter-spacing:.06em}.intro{padding-block:30px 24px}.gallery{grid-template-columns:1fr;gap:18px}.note{padding:22px}footer{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div><img src="assets/logo.png" width="108" height="123" alt="Księgowość IT"><span class="badge">Propozycje nowej strony</span></div></header>
+<main>
+<section class="intro" aria-labelledby="title"><h1 id="title">Ta sama księgowość. <em>Pięć</em> nowych odsłon.</h1><p>Każda miniatura otwiera działającą, wielostronicową stronę. Obejrzyj też na telefonie i wybierz kierunek, który najlepiej pasuje do biura.</p></section>
+<section class="gallery" aria-label="Pięć wersji strony">
+<a class="option" href="wersja-1/"><div class="picture"><img src="miniatury/wersja-1.jpg" width="1440" height="900" alt="Podgląd wersji 1"></div><div class="label"><strong>Wersja 1<small>KOBALT</small></strong><span>Otwórz ↗</span></div></a>
+<a class="option" href="wersja-2/"><div class="picture"><img src="miniatury/wersja-2.jpg" width="1440" height="900" alt="Podgląd wersji 2"></div><div class="label"><strong>Wersja 2<small>DOKUMENTACJA</small></strong><span>Otwórz ↗</span></div></a>
+<a class="option" href="wersja-3/"><div class="picture"><img src="miniatury/wersja-3.jpg" width="1440" height="900" alt="Podgląd wersji 3"></div><div class="label"><strong>Wersja 3<small>GABINET</small></strong><span>Otwórz ↗</span></div></a>
+<a class="option" href="wersja-4/"><div class="picture"><img src="miniatury/wersja-4.jpg" width="1440" height="900" alt="Podgląd wersji 4" loading="lazy"></div><div class="label"><strong>Wersja 4<small>PRODUKT</small></strong><span>Otwórz ↗</span></div></a>
+<a class="option" href="wersja-5/"><div class="picture"><img src="miniatury/wersja-5.jpg" width="1440" height="900" alt="Podgląd wersji 5" loading="lazy"></div><div class="label"><strong>Wersja 5<small>TERMINAL</small></strong><span>Otwórz ↗</span></div></a>
+<aside class="note"><h2>Jak wybrać?</h2><p>Kliknij miniaturę, przejdź po podstronach i sprawdź widok na telefonie. W stopce każdej wersji jest link <b>„← Wszystkie wersje”</b>.<br><br>Masz faworytkę? Wystarczy podać jej numer.</p></aside>
+</section>
+</main>
+<footer><span>Księgowość IT · propozycje do wyboru</span><span>To nie jest oficjalna strona biura.</span></footer>
+</body>
+</html>
