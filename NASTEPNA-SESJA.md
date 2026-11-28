@@ -26,15 +26,15 @@ Alternatywa oficjalna: Higgsfield CLI, instrukcja na https://higgsfield.ai/cli (
 > 4. Sprawdź każdą wersję w Playwright (1440 px i 390 px, jasny i ciemny motyw), odśwież miniatury w miniatury/ i daj mi listę zmian.
 > Logo zostaje oryginalne, nie generuj go. Nie publikuj niczego bez mojej zgody.
 
-## 3. Publikacja podglądu (osobna decyzja)
+## 3. Publikacja podglądu
 
-SOWA-preview jest na GitHub Pages (`kzaorski/SOWA-preview`). Analogicznie dla tego projektu:
+Podgląd jest już opublikowany na GitHub Pages: https://kzaorski.github.io/ksiegowoscit-preview/
+Repozytorium: https://github.com/kzaorski/ksiegowoscit-preview (publiczne, gałąź `main`, katalog `/`).
+
+Po wygenerowaniu grafik i Twojej akceptacji wystarczy powiedzieć „wypchnij na gh-pages”, czyli:
 
 ```sh
-cd ~/dev/ksiegowoscit-preview
-git init && git add -A && git commit -m "Five multi-page website previews with gallery"
-gh repo create ksiegowoscit-preview --public --source . --push
-gh api -X POST repos/{owner}/ksiegowoscit-preview/pages -f "source[branch]=main" -f "source[path]=/"
+cd ~/dev/ksiegowoscit-preview && git add -A && git commit -m "Add Higgsfield images" && git push
 ```
 
-Podgląd będzie publiczny (`noindex` nie chroni dostępu). Katalogi `_brief/` i `_higgsfield/` warto przed publikacją dodać do `.gitignore`.
+GitHub Pages przebuduje stronę w ok. minutę. Katalogi `_brief/` i `_higgsfield/` są w `.gitignore` i zostają tylko lokalnie. Pamiętaj, że `og:image` wymaga pełnego adresu, np. `https://kzaorski.github.io/ksiegowoscit-preview/wersja-3/assets/img/og-image.jpg`.
