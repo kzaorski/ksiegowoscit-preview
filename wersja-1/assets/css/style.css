@@ -452,5 +452,4 @@ footer .back{color:var(--band-fg);white-space:nowrap}
 
 /* Higgsfield */
 .hero-art .hf-stage:has(img,video)::before{display:none}
-.hero-art .hf-stage video{z-index:1}
 @media (prefers-reduced-motion:reduce){.hero-art .hf-stage video{display:none}}
