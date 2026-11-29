@@ -9,7 +9,7 @@ Sześć niezależnych, wielostronicowych propozycji nowej strony ksiegowoscit.pl
 | `wersja-3/` | **Gabinet**: premium, szwajcarska siatka, szeryfowe nagłówki, najwięcej fotografii |
 | `wersja-4/` | **Produkt**: przyjazny styl SaaS, bento grid i makiety interfejsu |
 | `wersja-5/` | **Terminal**: dark-first, estetyka terminala i edytora kodu |
-| `wersja-6/` | **Teczki** — interaktywny stos kolorowych teczek z tematami obsługi |
+| `wersja-6/` | **Teczki** — księgowość przez pryzmat pierwszego kontraktu B2B, zagranicznych faktur i IP Box |
 
 Każda wersja ma podstrony: `index`, `uslugi`, `ip-box`, `wspolpraca`, `o-firmie`, `kontakt`, `rodo`, `404`.
 
