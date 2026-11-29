@@ -34,6 +34,8 @@ Miejsca na grafiki są oznaczone w HTML atrybutem `data-hf-slot` i komentarzem `
 
 Specyfikacja i prompty dla każdego slotu są w `wersja-N/IMAGES.md`, a procedura w `NASTEPNA-SESJA.md`.
 
+Stan (29.11.2026): wszystkie sloty mają już grafiki z Higgsfield (GPT Image 2.6, wideo Seedance 2.5 720p, pętle 5 s bez dźwięku). Hero w wersjach 1, 3, 4 i 5 to wideo z posterem WebP; przy `prefers-reduced-motion` zostaje sam obraz. `og:image` wskazuje na adres podglądu na GitHub Pages, więc przy przenosinach na ksiegowoscit.pl trzeba go zmienić. Oryginały, oba warianty każdego slotu i skrypt podmiany leżą lokalnie w `_higgsfield/` (poza repozytorium).
+
 ## Pliki pomocnicze
 
 - `_brief/`: brief treści, logo źródłowe, referencja wersji 1. Nie jest potrzebny do działania stron i można go nie publikować.

@@ -487,3 +487,12 @@ ul,ol{margin:0;padding:0}
 .tile--dark .chips li{background:rgba(255,255,255,.08);color:var(--on-navy)}
 .menu-panel a.btn{display:flex;color:var(--accent-ink)}
 @media (max-width:420px){.mock .doclist .status{font-size:.625rem;padding:3px 6px}.mock .doc-name small{display:none}}
+
+/* Higgsfield */
+.stage-orb img,.stage-orb video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.stage-orb .hero-video{-webkit-mask:url("../img/hero-3d-mask.png") center/contain no-repeat;mask:url("../img/hero-3d-mask.png") center/contain no-repeat}
+.ph-car:has(img),.ph-grant:has(img){background:none}
+.ph img{width:100%;height:100%;object-fit:cover}
+:root[data-theme="dark"] .stage-orb .hero-video{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stage-orb .hero-video{display:none}}
+@media (prefers-reduced-motion:reduce){.stage-orb .hero-video{display:none}}

@@ -380,3 +380,7 @@ td.rate{font-family:var(--f-mono);font-weight:600;color:var(--ink);white-space:n
   table.stack th,table.stack td{display:block;border:0;padding:3px 14px}
   table.stack td::before{content:attr(data-label);display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:6px}
 }
+
+/* Higgsfield */
+.figure picture{display:block}
+.figure img{display:block}

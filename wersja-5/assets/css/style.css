@@ -618,3 +618,12 @@ main { display: block; }
   .ipbox-visual { background: #121927; }
 }
 .man-sec .man-label { font-family: var(--mono); font-size: 1.05rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--amber); margin: 0 0 1rem; }
+
+/* Higgsfield */
+.hero-media > img,.hero-media > video{position:absolute;inset:0}
+@media (prefers-reduced-motion:reduce){.hero-video{display:none}}
+.page-head .ph-layer{background:linear-gradient(color-mix(in srgb,var(--bg) 45%,transparent),color-mix(in srgb,var(--bg) 45%,transparent)),url("../img/page-head.webp") right center / cover no-repeat}
+@media (prefers-color-scheme:light){
+  .hero-media > img,.hero-media > video{opacity:.22;filter:saturate(.7)}
+  .page-head .ph-layer{background:none}
+}

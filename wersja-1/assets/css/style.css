@@ -449,3 +449,8 @@ footer .back{color:var(--band-fg);white-space:nowrap}
 }
 .team-wrap{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;min-width:0}
 .team-wrap .team{border:0;border-radius:0}
+
+/* Higgsfield */
+.hero-art .hf-stage:has(img,video)::before{display:none}
+.hero-art .hf-stage video{z-index:1}
+@media (prefers-reduced-motion:reduce){.hero-art .hf-stage video{display:none}}

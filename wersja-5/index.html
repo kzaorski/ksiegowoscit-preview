@@ -12,8 +12,10 @@
 <link rel="preload" href="assets/fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/InterTight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
-<!-- HF: og-image → assets/img/og-image.webp (1200×630). Po wygenerowaniu odkomentuj i podaj adres bezwzględny:
-<meta property="og:image" content="https://ksiegowoscit.pl/assets/img/og-image.webp" data-hf-slot="og-image"> -->
+<!-- HF: og-image → assets/img/og-image.jpg (adres podglądu; na produkcji podać docelowy URL) -->
+<meta property="og:image" content="https://kzaorski.github.io/ksiegowoscit-preview/wersja-5/assets/img/og-image.jpg" data-hf-slot="og-image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <script>document.documentElement.classList.add("js")</script>
 <script src="assets/js/main.js" defer></script>
 </head>
@@ -48,9 +50,10 @@
 <section class="hero">
   <!-- HF: hero-loop → assets/img/hero-loop.mp4 (+ poster assets/img/hero-loop.webp) -->
   <div class="hero-media" data-hf-slot="hero-loop" aria-hidden="true">
-    <div class="ph ph-glow"></div>
-    <div class="ph ph-bokeh"></div>
-    <div class="ph ph-grid"></div>
+    <img src="assets/img/hero-loop.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-loop.webp" width="1280" height="720">
+      <source src="assets/img/hero-loop.mp4" type="video/mp4">
+    </video>
     <div class="ph ph-scan"></div>
   </div>
   <div class="hero-scrim" aria-hidden="true"></div>

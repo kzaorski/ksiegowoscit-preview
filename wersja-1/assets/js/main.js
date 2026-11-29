@@ -44,3 +44,11 @@
     });
   });
 })();
+
+/* Higgsfield: przy ograniczonym ruchu wideo w tle się nie odtwarza */
+(function () {
+  var mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (!mq || !mq.matches) return;
+  var vids = document.querySelectorAll("video[autoplay]");
+  for (var i = 0; i < vids.length; i++) { vids[i].removeAttribute("autoplay"); vids[i].pause(); }
+})();
