@@ -453,3 +453,47 @@ footer .back{color:var(--band-fg);white-space:nowrap}
 /* Higgsfield */
 .hero-art .hf-stage:has(img,video)::before{display:none}
 @media (prefers-reduced-motion:reduce){.hero-art .hf-stage video{display:none}}
+/* eFakturka */
+.efk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3.5rem;align-items:center}
+.efk-txt h2{font-size:var(--step-3);font-weight:700;margin-top:.8rem}
+.efk-txt h2 em{font-style:normal;color:var(--accent)}
+.efk-txt > p{color:var(--muted);margin-top:1.2rem;max-width:52ch}
+.efk-list{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.6rem}
+.efk-list li{padding-left:1.4rem;position:relative}
+.efk-list li::before{content:"→";position:absolute;left:0;color:var(--accent);font-family:var(--f-mono)}
+.efk-list b{font-weight:600}
+.efk-list span{color:var(--muted)}
+.efk-list b::after{content:" · ";color:var(--muted);font-weight:400}
+.efk-note{font-family:var(--f-mono);font-size:var(--step--1);color:var(--muted);margin-top:1rem}
+/* logo eFakturki: niebieski zaokrąglony kwadrat z „eF” */
+.efk-logo{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:#2F4BFF;color:#fff;font:600 .6875rem/1 var(--f-body);letter-spacing:-.02em;flex-shrink:0}
+/* makieta panelu w języku okna IDE */
+.efk-shell{display:grid;grid-template-columns:11.5rem minmax(0,1fr)}
+.efk-side{display:flex;flex-direction:column;gap:.1rem;padding:.9rem .6rem;border-right:1px solid var(--band-line);color:var(--band-muted);font-size:.75rem}
+.efk-side > span{padding:.4rem .55rem;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.efk-side .efk-brand{display:flex;align-items:center;gap:.5rem;color:var(--band-fg);font:600 .875rem var(--f-body);padding:.2rem .55rem .8rem;overflow:visible}
+.efk-side .on{color:var(--band-fg);background:color-mix(in srgb,var(--band-accent) 18%,transparent);box-shadow:inset 2px 0 0 var(--band-accent)}
+.efk-main{min-width:0;display:flex;flex-direction:column}
+.efk-head{padding:1rem 1.1rem 0;display:grid;gap:.2rem}
+.efk-head b{font:600 1rem var(--f-body);color:var(--band-fg)}
+.efk-head span{color:var(--band-muted);font-size:.75rem}
+.efk-app .ide-body{padding-top:.6rem;padding-bottom:.6rem}
+.efk-app .ide-row{grid-template-columns:2.4rem 1fr auto}
+.efk-app .ln{text-align:left;font-size:.6875rem;opacity:1;color:var(--band-accent)}
+.efk-alert{margin:0 1.1rem 1.1rem;display:flex;gap:.6rem;align-items:flex-start;border:1px solid var(--band-line);border-radius:8px;padding:.6rem .75rem;color:var(--band-fg)}
+.efk-alert .d{color:var(--band-muted);display:block;font-size:.75rem}
+.efk-dot{width:8px;height:8px;border-radius:50%;background:#F2B347;margin-top:.35rem;flex-shrink:0;box-shadow:0 0 0 4px color-mix(in srgb,#F2B347 20%,transparent)}
+/* współpraca: notka pod krokami */
+.efk-card .badge.efk-logo{width:48px;height:48px;border-radius:12px;background:#2F4BFF;color:#fff;font:600 1.125rem/1 var(--f-body)}
+.efk-link{display:inline-block;margin-top:.75rem;font-family:var(--f-mono);font-size:.875rem;font-weight:500;color:var(--accent);text-decoration:none}
+.efk-link:hover{text-decoration:underline}
+.perk a{color:var(--accent);font-family:var(--f-mono);font-size:.875rem;text-decoration:none;white-space:nowrap}
+.perk a:hover{text-decoration:underline}
+@media (max-width:980px){.efk{grid-template-columns:1fr;gap:2.5rem}}
+@media (max-width:560px){
+  .efk-shell{grid-template-columns:1fr}
+  .efk-side{flex-direction:row;flex-wrap:nowrap;overflow:hidden;border-right:0;border-bottom:1px solid var(--band-line);padding:.6rem;gap:.25rem;align-items:center}
+  .efk-side > span:not(.efk-brand):not(.on){display:none}
+  .efk-side .efk-brand{padding:.2rem .55rem;margin-right:auto}
+}
+@media (max-width:420px){.efk-app .ide-row{grid-template-columns:2.2rem minmax(0,1fr) auto;gap:.5rem}.efk-app .ide-row .st{grid-column:auto;justify-self:end}}

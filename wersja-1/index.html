@@ -68,7 +68,7 @@
         <div class="ide" role="img" aria-label="Przykładowy miesiąc rozliczeń: faktura B2B zaksięgowana, koszty opisane, JPK_V7M wysłany i VAT opłacony, ZUS opłacony, zaliczka na podatek do 20 grudnia, ewidencja IP Box uzupełniona.">
           <div class="ide-bar"><i></i><i></i><i></i><span>rozliczenie-11-2026.log</span><small>przykład</small></div>
           <div class="ide-body">
-            <div class="ide-row"><span class="ln">01</span><span>Faktura B2B nr 11/2026<span class="d">usługi programistyczne · PKD 62.01.Z</span></span><span class="st ok">zaksięgowana</span></div>
+            <div class="ide-row"><span class="ln">01</span><span>Faktura B2B nr 11/2026<span class="d">usługi programistyczne</span></span><span class="st ok">zaksięgowana</span></div>
             <div class="ide-row"><span class="ln">02</span><span>Koszty: sprzęt, licencje, coworking<span class="d">dokumenty przesłane elektronicznie</span></span><span class="st ok">opisane</span></div>
             <div class="ide-row"><span class="ln">03</span><span>JPK_V7M i płatność VAT<span class="d">termin: 25. dnia miesiąca</span></span><span class="st ok">rozliczone</span></div>
             <div class="ide-row"><span class="ln">04</span><span>ZUS DRA<span class="d">termin: 20. dnia miesiąca</span></span><span class="st ok">opłacony</span></div>
@@ -112,6 +112,53 @@
         <span class="role"><span>&lt;</span> startup <span>/&gt;</span></span>
       </div>
       <p class="who-note">Dopiero zakładasz działalność? Pomożemy ją założyć, wybrać formę opodatkowania i sprawdzić, czy możesz skorzystać z dotacji. Jesteśmy otwarci także na klientów spoza IT.</p>
+    </div>
+  </section>
+
+  <section class="s tight" id="efakturka" aria-labelledby="efakturka-h">
+    <div class="wrap efk">
+      <div class="efk-txt">
+        <span class="eyebrow">Własna aplikacja: eFakturka</span>
+        <h2 id="efakturka-h">Faktury, KSeF i podatki w <em>jednym panelu</em></h2>
+        <p>eFakturka to aplikacja webowa naszego biura, z której korzystają klienci. Wystawiasz w niej faktury, widzisz, co masz zapłacić i do kiedy, a dokumenty od księgowości masz zawsze pod ręką.</p>
+        <ul class="efk-list">
+          <li><b>Faktury przychodowe</b><span>wystawiasz i wysyłasz do KSeF</span></li>
+          <li><b>Faktury kosztowe</b><span>pobierane automatycznie z KSeF, ze statusem płatności</span></li>
+          <li><b>Podatki</b><span>ZUS, podatek dochodowy i VAT na dany miesiąc, z terminami. Oznaczasz wpłatę i dołączasz potwierdzenie przelewu.</span></li>
+          <li><b>Powiadomienia</b><span>o nowym zobowiązaniu i przypomnienia przed terminem</span></li>
+          <li><b>Pliki</b><span>foldery od księgowości: KPiR, zeznanie roczne, zapłacone podatki</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://efakturka.com/login" target="_blank" rel="noopener">Zaloguj się do eFakturki →<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
+          <a class="btn btn-ghost" href="wspolpraca.html">Jak zostać klientem</a>
+        </div>
+        <p class="efk-note">Logowanie dla obecnych klientów biura. Dostęp dostajesz po podpisaniu umowy.</p>
+      </div>
+
+      <div class="ide efk-app" role="img" aria-label="Przykładowy widok eFakturki: menu z sekcjami Panel główny, Faktury przychodowe, Faktury kosztowe, Podatki, Pliki i Kontakt. Otwarta karta Podatki za listopad 2026: ZUS opłacony, podatek dochodowy do zapłaty do 20 grudnia, VAT do zapłaty do 25 grudnia. Przypomnienie o zobowiązaniu VAT. Faktury kosztowe zsynchronizowane z KSeF.">
+        <div class="ide-bar"><i></i><i></i><i></i><span>efakturka.com · podatki</span><small>przykład</small></div>
+        <div class="efk-shell">
+          <div class="efk-side" aria-hidden="true">
+            <span class="efk-brand"><span class="efk-logo">eF</span>eFakturka</span>
+            <span>Panel główny</span>
+            <span>Faktury przychodowe</span>
+            <span>Faktury kosztowe</span>
+            <span class="on">Podatki</span>
+            <span>Pliki</span>
+            <span>Kontakt</span>
+          </div>
+          <div class="efk-main">
+            <div class="efk-head"><b>Podatki — listopad 2026</b><span>zobowiązania opublikowane przez Twój zespół księgowy</span></div>
+            <div class="ide-body">
+              <div class="ide-row"><span class="ln">ZUS</span><span>Składki ZUS<span class="d">termin: 20.12.2026</span></span><span class="st ok">opłacone</span></div>
+              <div class="ide-row"><span class="ln">PIT</span><span>Podatek dochodowy<span class="d">termin: 20.12.2026</span></span><span class="st due">do 20.12</span></div>
+              <div class="ide-row"><span class="ln">VAT</span><span>VAT · JPK_V7M<span class="d">termin: 25.12.2026</span></span><span class="st due">do 25.12</span></div>
+            </div>
+            <div class="efk-alert"><span class="efk-dot"></span><span>Przypomnienie o zobowiązaniu<span class="d">VAT · termin 25.12.2026</span></span></div>
+          </div>
+        </div>
+        <div class="ide-foot"><span>KSeF: <b>faktury kosztowe zsynchronizowane</b></span><span>oczekujące na KSeF: <b>0</b></span></div>
+      </div>
     </div>
   </section>
 
@@ -160,7 +207,8 @@
         </div>
         <p>Oprócz księgowości dostajesz doradztwo, za które gdzie indziej płaci się osobno.</p>
       </div>
-      <div class="perks">
+      <div class="perks five">
+        <div class="perk"><span class="k">app</span><h3>eFakturka</h3><p>Nasza aplikacja: faktury z KSeF, podatki z terminami i pliki od księgowości. <a href="#efakturka">Zobacz →</a></p></div>
         <div class="perk"><span class="k">0 zł</span><h3>Doradztwo finansowe</h3><p>Analizujemy wydatki i pokazujemy, gdzie realnie da się zaoszczędzić.</p></div>
         <div class="perk"><span class="k">0 zł</span><h3>Doradztwo ubezpieczeniowe</h3><p>Polisy i leasingi: doradztwo i wyceny bez dodatkowych opłat.</p></div>
         <div class="perk"><span class="k">UE</span><h3>Pomoc przy dotacjach</h3><p>Przy otwarciu lub rozwoju działalności, od początku do końca.</p></div>
@@ -196,6 +244,7 @@
       <a href="o-firmie.html">O firmie</a>
       <a href="kontakt.html">Kontakt</a>
       <a href="rodo.html">RODO</a>
+      <a href="https://efakturka.com/login" target="_blank" rel="noopener">eFakturka — logowanie<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
       <!-- TODO: link do profilu na Facebooku (adres nieznany) -->
     </nav>
     <div class="f-contact">
