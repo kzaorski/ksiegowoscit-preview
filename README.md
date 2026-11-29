@@ -1,6 +1,6 @@
 # Księgowość IT — podglądy
 
-Sześć niezależnych, wielostronicowych propozycji nowej strony ksiegowoscit.pl (biuro rachunkowe dla specjalistów IT). Obecna strona i domena pozostają bez zmian.
+Siedem niezależnych, wielostronicowych propozycji nowej strony ksiegowoscit.pl (biuro rachunkowe dla specjalistów IT). Obecna strona i domena pozostają bez zmian.
 
 | Wersja | Kierunek |
 |---|---|
@@ -10,6 +10,7 @@ Sześć niezależnych, wielostronicowych propozycji nowej strony ksiegowoscit.pl
 | `wersja-4/` | **Produkt**: przyjazny styl SaaS, bento grid i makiety interfejsu |
 | `wersja-5/` | **Terminal**: dark-first, estetyka terminala i edytora kodu |
 | `wersja-6/` | **Teczki** — księgowość przez pryzmat pierwszego kontraktu B2B, zagranicznych faktur i IP Box |
+| `wersja-7/` | **Księga**: strona jak arkusz księgi rachunkowej. Czerwony margines z numerami zapisów, konto teowe „Ty / My”, sama typografia (Archivo, Red Hat Mono), bez zdjęć i grafik AI, jasny i ciemny motyw |
 
 Każda wersja ma podstrony: `index`, `uslugi`, `ip-box`, `wspolpraca`, `o-firmie`, `kontakt`, `rodo`, `404`.
 
